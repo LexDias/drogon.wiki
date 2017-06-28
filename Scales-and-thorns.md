@@ -1,6 +1,6 @@
 These instructions apply to all scales and thorns parts. They all come in pairs. Let's use parts 1 and 2 from `scales sheet`.
 
-<img src="./images/scales01.png" alt="Scales - parts 1 and 2" style="width: 200px;"/>
+<img src="./images/scales01.png" alt="Scales - parts 1 and 2" style="width: 100px;"/>
 
 Cut parts along the pink line and stop to take a look at these tabs. They have the same texture as the skin and straight edges. When cutting, try making sinuous movements with the Craft knife, as shown below. That will make the tabs less visible when glued to the skin.
 
