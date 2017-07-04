@@ -8,3 +8,5 @@ All these scales and horns should be assembled as described in [Scales-and-thorn
 Parts 9-10 shall be glued around part 6.
 
 [[/images/tail04.png|Tail 04]]
+
+**Don't forget to color white edges with a marker or pencil**
