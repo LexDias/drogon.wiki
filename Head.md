@@ -49,6 +49,7 @@ When all the teeth are in place, apply a thin layer of glue to make them sturdie
 
 [[/images/head23.png|Head 23]]
 
+All these scales and horns should be assembled as described in [Scales-and-thorns instructions page](../Scales-and-thorns)
 `tail`, `body` and `scales` indicate the pages where these parts can be found.
 
 [[/images/head24.png|Head 24]]
