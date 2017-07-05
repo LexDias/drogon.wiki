@@ -24,8 +24,8 @@ And you can collaborate, of course!
 * There is an edge where you close the cylinder or cone. Let's call it the **guide edge**. Use this **guide edge** as an alignment mark when glueing one part to another.
 
 # Assembling sequence
-1. Head
-1. Tail
-1. Legs
-1. Body
-1. Wings
+1. [[Head]]
+1. [[Tail]]
+1. [[Legs]]
+1. [[Body]]
+1. [[Wings]]
