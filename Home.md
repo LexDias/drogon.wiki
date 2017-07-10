@@ -22,6 +22,7 @@ And you can collaborate, of course!
 * When building, be sure the glue dries completely before proceeding to the next step
 * When joining opened parts, like partial cones and cylinders, start gluing two tabs. When completely dry, glue remaining tabs
 * There is an edge where you close the cylinder or cone. Let's call it the **guide edge**. Use this **guide edge** as an alignment mark when glueing one part to another.
+* Cut some stripes from ´textures´ file to hide some joints
 
 # Assembling sequence
 1. [[Head]]
@@ -29,3 +30,4 @@ And you can collaborate, of course!
 1. [[Legs]]
 1. [[Body]]
 1. [[Wings]]
+1. [[Base]]

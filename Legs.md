@@ -34,6 +34,8 @@ Glue part 11 in part 9, as shown above. The next steps will show you how to add 
 
 [[/images/legs14.png|Legs 14]]
 
+Numbers on white faces indicate which parts shall be glued on it.
+
 [[/images/legs15.png|Legs 15]]
 
 [[/images/legs16.png|Legs 16]]
