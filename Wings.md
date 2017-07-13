@@ -2,6 +2,8 @@
 
 These are the instructions for assembling left wing. Same procedure applies to right wing. 
 
+**Print pages 4 to 9 on a regular paper (75g/m<sup>2</sup>).** This way, wings will be lighter.
+
 When cylinders and cones are assembled, there is an edge where you close the cylinder or cone. Let's call it the **guide edge**. Use this **guide edge** as an alignment mark when glueing one part to another.
 
 [[/images/wings01.png|Wings 01]]
